@@ -1,0 +1,20 @@
+BLEMISH CHECK 2026-12-27 03:04 PM  (5 poses x 14 views, 19 s)
+FAILED: 15 spots to look at (7 poke, 1 back, 1 stretch, 1 float, 5 texture), 21 minor, 0 allowed, 0 new since the last run, 0 gone.
+Poses checked (5): rest, bend@6, bend@16, bend@25, bend@35
+Top 15 in contact.png.
+
+ 1. texture smeared on Vest | left arm | score 72244 | poses: bend@35, bend@25, bend@16 +2 | 35 views | at [0.168, -0.024, 1.195]
+ 2. texture smeared on Vest | left arm | score 35200 | poses: rest, bend@16, bend@25 +2 | 13 views | at [0.165, 0.058, 1.210]
+ 3. Shirt shows through Vest | chest | score 29862 | poses: bend@16, bend@6 | 9 views | at [0.002, -0.159, 1.213]
+ 4. Shirt shows through Vest | back | score 6436 | poses: bend@35 | 1 views | at [-0.025, 0.154, 1.246]
+ 5. Shirt shows through Vest | back | score 4929 | poses: bend@25, bend@16, bend@35 +2 | 7 views | at [-0.043, 0.153, 1.302]
+ 6. Shirt shows through Vest | back | score 3553 | poses: bend@25, bend@16, bend@35 +2 | 7 views | at [0.034, 0.154, 1.300]
+ 7. Shirt stretched 8.0x (spike or torn weights) | chest | score 3222 | poses: bend@35, bend@25, bend@16 | 29 views | at [-0.012, -0.159, 1.203]
+ 8. texture smeared on Vest | left armpit | score 1451 | poses: bend@16 | 1 views | at [0.163, 0.067, 1.310]
+ 9. loose bit of Vest comes away from what it sits on | chest | score 1235 | poses: bend@6, bend@35, bend@25 +1 | 43 views | at [0.000, -0.204, 1.292]
+10. Shirt shows through Vest | right chest | score 1028 | poses: bend@35, bend@16 | 2 views | at [-0.140, -0.073, 1.171]
+11. texture smeared on Vest | chest | score 862 | poses: bend@35, bend@25, bend@16 +2 | 48 views | at [0.000, -0.200, 1.300]
+12. texture smeared on Vest | left chest | score 851 | poses: bend@35 | 1 views | at [0.167, -0.053, 1.128]
+13. Shirt shows through Vest | chest | score 383 | poses: rest, bend@6 | 3 views | at [0.025, -0.156, 1.324]
+14. Shirt shows through Vest | chest | score 383 | poses: rest, bend@6, bend@16 | 3 views | at [-0.051, -0.151, 1.321]
+15. back side of Body showing (hole or inside-out face) | left back of leg | score 375 | poses: rest, bend@6, bend@16 +2 | 10 views | at [-0.015, 0.000, 0.645]

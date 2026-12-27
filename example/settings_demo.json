@@ -1,0 +1,47 @@
+{
+ "rest_pose": true,
+ "sample_actions": 4,
+ "bones": {
+  "up": [
+   "hips",
+   "head"
+  ],
+  "left": [
+   "arm_r",
+   "arm_l"
+  ],
+  "toe": [
+   "toe_l",
+   "toe_end_l"
+  ],
+  "torso": "chest",
+  "center": "chest",
+  "upper_spine": [
+   "chest"
+  ],
+  "upper_arm": "arm"
+ },
+ "regions": {
+  "hips": [
+   "hips",
+   "seat"
+  ],
+  "chest": [
+   "chest",
+   "back"
+  ],
+  "head": [
+   "head",
+   "back of head"
+  ],
+  "arm": [
+   "arm",
+   "arm"
+  ],
+  "leg": [
+   "leg front",
+   "back of leg"
+  ]
+ },
+ "minor_score": 300
+}
